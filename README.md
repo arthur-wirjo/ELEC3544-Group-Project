@@ -18,7 +18,7 @@ Arthur Wirjolukito, Daren Choi. Report commit: `a1b2c3d` (tag v1.0-report).
 Seeds: `random_state=42` throughout. Environment: Python 3.10.12, Google Colab.
 
 ## Data notes
-SIS and richku data are scraped from login-protected sites for coursework only. [Add anonymisation and permission note.] No credentials are committed.
+SIS and richku data are scraped from login-protected sites for coursework only. 
 
 ## AI tools
 See report, "AI Tool Use" section.
